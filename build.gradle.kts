@@ -96,6 +96,7 @@ dependencies {
     testRuntimeOnly("org.spekframework.spek2:spek-runner-junit5:$spekVersion") {
         exclude(group = "org.jetbrains.kotlin")
     }
+    testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
 
 swaggerSources {
